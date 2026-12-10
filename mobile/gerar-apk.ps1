@@ -1,6 +1,6 @@
 ﻿# Gera o APK do app na nuvem da Expo e baixa para a pasta "apk" do projeto.
 # Não precisa mexer em nada: o número da versão sobe sozinho a cada APK.
-# Jeito fácil: dar dois cliques em GERAR-APK.bat, na pasta principal do projeto.
+# Jeito fácil: dar dois cliques em GERAR-APK.bat, na pasta atalhos do projeto.
 #
 # Na primeira vez:
 #  - entre com a sua conta da Expo (expo.dev) quando pedir;

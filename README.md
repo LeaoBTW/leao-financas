@@ -33,13 +33,14 @@ supabase/
   migrations/      schema, RLS, Vault, functions and schedules, in date order
   functions/       salvar-credenciais, validar-conexao, sync and _shared (Pluggy and Supabase clients)
 scripts/           install/update the backend for each user, publish OTA updates, end-to-end backend test
-*.bat              double-click shortcuts for the scripts (Windows)
+atalhos/           double-click .bat shortcuts for the scripts (Windows)
+docs/              setup guide and user guide (Portuguese)
 ```
 
 ## Docs (Portuguese)
 
-- [GUIA-COMPLETO.md](GUIA-COMPLETO.md): from zero to APK (accounts, backend, app, updates, technical reference, troubleshooting).
-- [GUIA-USUARIO.md](GUIA-USUARIO.md): setting up the app on a new phone.
+- [GUIA-COMPLETO.md](docs/GUIA-COMPLETO.md): from zero to APK (accounts, backend, app, updates, technical reference, troubleshooting).
+- [GUIA-USUARIO.md](docs/GUIA-USUARIO.md): setting up the app on a new phone.
 
 ## How it was built
 

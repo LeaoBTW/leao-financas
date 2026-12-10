@@ -1,6 +1,6 @@
 ﻿# Instala ou atualiza o backend (tabelas + funções) num projeto Supabase.
 #
-# Jeito fácil: dar dois cliques em INSTALAR-BACKEND.bat, na pasta principal do projeto.
+# Jeito fácil: dar dois cliques em INSTALAR-BACKEND.bat, na pasta atalhos do projeto.
 # Ou, no PowerShell, na pasta do projeto:
 #   powershell -ExecutionPolicy Bypass -File scripts\instalar.ps1 -ProjectRef SEU_PROJECT_REF
 #

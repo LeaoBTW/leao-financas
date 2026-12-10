@@ -118,7 +118,7 @@ O Supabase guarda os seus dados na nuvem, de graça. O projeto fica na **sua** c
 
 Essa etapa é feita **no computador de quem administra o app**, com você do lado.
 
-1. No computador, dê dois cliques em **`INSTALAR-BACKEND.bat`**, na pasta do projeto.
+1. No computador, dê dois cliques em **`INSTALAR-BACKEND.bat`**, na pasta atalhos do projeto.
 2. Quando pedir o **Project ID**, digite o seu (etapa 3).
 3. Quando perguntar se o projeto é de **outra pessoa**, responda **s**. Assim a sua conta é desconectada do computador no fim.
 4. O navegador abre: **entre na SUA conta do Supabase** e confirme.

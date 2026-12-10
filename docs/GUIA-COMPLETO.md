@@ -2,7 +2,7 @@
 
 Para quem vai montar tudo: baixar o código, criar as contas, instalar o servidor, rodar o app e gerar o APK. Inclui todos os passos do **[Guia do usuário](GUIA-USUARIO.md)**.
 
-Tudo aqui é gratuito para uso pessoal. Os comandos são para **Windows**. Os passos mais usados viram arquivos `.bat`: é só dar **dois cliques**.
+Tudo aqui é gratuito para uso pessoal. Os comandos são para **Windows**. Os passos mais usados viram arquivos `.bat`, na pasta `atalhos`: é só dar **dois cliques**.
 
 ---
 
@@ -82,7 +82,7 @@ cd leao-financas
 
 Se o repositório for privado, o Git pede o login do GitHub e precisa ter acesso liberado. Para pegar atualizações depois: `git pull`.
 
-Na pasta principal ficam os atalhos:
+Na pasta `atalhos` ficam os atalhos:
 
 | Arquivo | O que faz |
 |---|---|
@@ -325,8 +325,8 @@ Quem instala não fica com acesso a nada: o projeto, as credenciais e o login s�
 ### Estrutura
 
 ```
-*.bat                   atalhos (instalar, atualizar todos, publicar, desfazer, APK, Expo Go)
-GUIA-USUARIO.md, GUIA-COMPLETO.md, README.md
+atalhos/*.bat           atalhos (instalar, atualizar todos, publicar, desfazer, APK, Expo Go)
+docs/                   GUIA-USUARIO.md e GUIA-COMPLETO.md
 scripts/
   instalar.ps1          instala ou atualiza o servidor de um projeto
   configurar-projetos.ps1, atualizar-backend-todos.ps1, comum.ps1   servidor de todos
