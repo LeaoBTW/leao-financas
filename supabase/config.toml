@@ -1,0 +1,13 @@
+# Configuração mínima para a CLI do Supabase.
+project_id = "LeaoBTW_FinanceApp"
+
+# As funções validam o login por conta própria (e o agendamento usa um segredo),
+# por isso a verificação automática de JWT fica desligada.
+[functions.sync]
+verify_jwt = false
+
+[functions.salvar-credenciais]
+verify_jwt = false
+
+[functions.validar-conexao]
+verify_jwt = false

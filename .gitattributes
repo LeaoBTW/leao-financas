@@ -1,0 +1,4 @@
+# A impressão digital do app (runtimeVersion) lê estes arquivos byte a byte: com CRLF (git no Windows)
+# ela muda e o PUBLICAR-ATUALIZACAO pede APK novo à toa. Ficam sempre com LF.
+mobile/.gitignore text eol=lf
+mobile/eas.json text eol=lf
